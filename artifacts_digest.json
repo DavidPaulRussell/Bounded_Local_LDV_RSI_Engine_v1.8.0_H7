@@ -1,0 +1,223 @@
+{
+  "build": "B18",
+  "count": 43,
+  "files": [
+    {
+      "bytes": 2935,
+      "path": "README.md",
+      "sha256": "826a2acc4d2d2186ded691c108098a424a2e24d5eb69a3eef8e6b3159dab80b9"
+    },
+    {
+      "bytes": 2303,
+      "path": "config.json",
+      "sha256": "83ad0231b9c0fbfc39253a996cc3add15c2b6e2dfb75b3aca6e17b8ee44d0600"
+    },
+    {
+      "bytes": 1295,
+      "path": "contract/boundary.schema.json",
+      "sha256": "cc9063b9a907b21ddcbc496f759c12197a757e830daed103495bf4e15cbcfdae"
+    },
+    {
+      "bytes": 643,
+      "path": "contract/errors.json",
+      "sha256": "911d1622849503f2daa3d2fecf551255a5a9597b63b76c07c6d731b3cfeb7dad"
+    },
+    {
+      "bytes": 1929,
+      "path": "decisions.md",
+      "sha256": "08428b0d2cd4f7fad597e88f2a2bf3a218f0969404b4b6f676d468e2d4d15c1a"
+    },
+    {
+      "bytes": 1963,
+      "path": "failure-cards.md",
+      "sha256": "78462bbec7e8822cd2748284cba710f6566cddf1a3f63921592d845dfbaa4fbe"
+    },
+    {
+      "bytes": 2731,
+      "path": "ff_triage.md",
+      "sha256": "873a68ba0a93610f63fb18b0c01d659f36c784ed90c9ad63e594cb125926c748"
+    },
+    {
+      "bytes": 6448,
+      "path": "fixtures/expected.jsonl",
+      "sha256": "af38b2ae983c4e129da1a49f3b83fcd60ae9c892e2c694a6fd403ec5ead8e0d3"
+    },
+    {
+      "bytes": 1336,
+      "path": "handoff.md",
+      "sha256": "418b0772ab12412bce6b66556676faf47fe9590830acd5587486d31eb4b9ba52"
+    },
+    {
+      "bytes": 1673,
+      "path": "hardening.md",
+      "sha256": "f5c7c68a674441793463fa6c4536c93caa21eb54207533a3e7bd55f4d8f0f6c8"
+    },
+    {
+      "bytes": 1867,
+      "path": "limitations.md",
+      "sha256": "a07e0a093bb74c3f0bf494462e605b4354172a349a6c6c8abf1b9eef930ca5f3"
+    },
+    {
+      "bytes": 2009,
+      "path": "mechanism-design.md",
+      "sha256": "d8091c40a18ae673ebe57e9b156edc88110fcdbc9cfa0fe2e004c3c1abd40d28"
+    },
+    {
+      "bytes": 1464,
+      "path": "next-iteration-plan.md",
+      "sha256": "c33aae03f8f3221ada03349f7310541816f00881d7e14ad5666733ec34f39486"
+    },
+    {
+      "bytes": 5122,
+      "path": "preflight/report.json",
+      "sha256": "5f44b2b6ee3a6a2fdd5ce28d79d25d8c34d5733b46426f915b15294d5ce4093f"
+    },
+    {
+      "bytes": 945,
+      "path": "qualification/b18_core.json",
+      "sha256": "16da78f8e349660a797ff4b7e0e1a2a60f589498f273d497372435b71f6536f3"
+    },
+    {
+      "bytes": 31547,
+      "path": "registry/anchors.json",
+      "sha256": "a109acc8b506cec14b7f5b976b9d0f1e8902c43d78e2e48d4a5521f32f5f7a06"
+    },
+    {
+      "bytes": 7029,
+      "path": "registry/source-register.md",
+      "sha256": "7dcdf0c7b2b9669d45cbfe9f965043130dae1d2d902ef82ab475eaef227efca9"
+    },
+    {
+      "bytes": 12533,
+      "path": "registry/sources.jsonl",
+      "sha256": "d4f2d8c55584d1199e881ce08bf8473e61b82f8c44a6d19d5e96d667a473d013"
+    },
+    {
+      "bytes": 4816,
+      "path": "results.md",
+      "sha256": "edb93934eb81acf95fa7ef1b7fa6933a3b8e8dc90dbf7835bcb990da471b6e57"
+    },
+    {
+      "bytes": 791,
+      "path": "resume.md",
+      "sha256": "09e7eb02cf8676c3f63604dc6fc70e570ca938780ba95866a141202e10784620"
+    },
+    {
+      "bytes": 817,
+      "path": "rollback-register.md",
+      "sha256": "c5f7b6cf571ee7c50ec24233590c08b6d01364492e0db6e99f5ea7ccd541fc0d"
+    },
+    {
+      "bytes": 3701,
+      "path": "spec-scope.md",
+      "sha256": "ba3bccb0a712c5a4646493e46d11d68c4039da70a5718b2450b453b88774ae7d"
+    },
+    {
+      "bytes": 385,
+      "path": "src/preflight_b18.py",
+      "sha256": "911533910e69e1acfdbc96942f5a3cf497cd3fcc3fadf9796a7eac60f5bd4dbb"
+    },
+    {
+      "bytes": 557,
+      "path": "src/replay_b18.py",
+      "sha256": "c19bc75ee459134f5a958d48e14d8089676d01dde470ccdb4857272e8b226bf4"
+    },
+    {
+      "bytes": 399,
+      "path": "src/run_b18.py",
+      "sha256": "c7096380e9995c38050d77ed97ce321770d66e0e2ece5c4110c4c7a1a8e1b0ee"
+    },
+    {
+      "bytes": 380,
+      "path": "src/write_reports_b18.py",
+      "sha256": "de1beb0aaa173a0cf9fba135344be64a4a93a6ea262edc99057019e4a604d2c1"
+    },
+    {
+      "bytes": 18695,
+      "path": "task-evidence.md",
+      "sha256": "673eaddf21f0cb9f72d8c8ae9a55589db2b9ed7db3416e3c3d8a475c5f50485f"
+    },
+    {
+      "bytes": 5232,
+      "path": "tests/test_b18.py",
+      "sha256": "d96cf6e3c5fa584c171db9ac74579115aedc6a1af963c558cf47c691538afe90"
+    },
+    {
+      "bytes": 1960,
+      "path": "threat-model.md",
+      "sha256": "94a5700b83a7107c39d1f01d5f96e140a9713f2090c6f67bddf70651f0715451"
+    },
+    {
+      "bytes": 3200,
+      "path": "validation/phase_0.json",
+      "sha256": "44033cd7f9aa4c3cb252aba785f162c2a4f6ac20cbf21899428cb7992111622f"
+    },
+    {
+      "bytes": 2227,
+      "path": "validation/phase_0_report.md",
+      "sha256": "88e8d4de8078d4b55561b6841e8270397268f814d49d2a19b6a37fe930091e2f"
+    },
+    {
+      "bytes": 2837,
+      "path": "validation/phase_1.json",
+      "sha256": "1c83e07aa76ae0104d0f6a6a0b3aa2ca4cadd3f3f8dc74d298f50b32cb28b7ba"
+    },
+    {
+      "bytes": 2034,
+      "path": "validation/phase_1_report.md",
+      "sha256": "9a3f481d779aef73fe213e0fe7fbf414cf8b89b53b313c57ee273df7ac145225"
+    },
+    {
+      "bytes": 2776,
+      "path": "validation/phase_2.json",
+      "sha256": "d8ed9a7c444f49b176a186977df5d5a4b25eef05bbb00c87de4a8ff5ddc6e5f9"
+    },
+    {
+      "bytes": 2037,
+      "path": "validation/phase_2_report.md",
+      "sha256": "128fba2f2bb6f00e1b56072ba1a05b1a65ebd681da34d5dddf7598f19bade4c7"
+    },
+    {
+      "bytes": 2646,
+      "path": "validation/phase_3.json",
+      "sha256": "595d412b40eb536b5b4d1d3d82444c61de8296a51d969fc8a47fda498dd2d942"
+    },
+    {
+      "bytes": 1991,
+      "path": "validation/phase_3_report.md",
+      "sha256": "d2daaa7ba5b26d147ae218bef5fca58783faa1e918f2be40a471ddd69a71adef"
+    },
+    {
+      "bytes": 3081,
+      "path": "validation/phase_4.json",
+      "sha256": "fd73eef539a163a1747c725dcaceea131183152119f544ecd35026c67301d907"
+    },
+    {
+      "bytes": 2226,
+      "path": "validation/phase_4_report.md",
+      "sha256": "3bd7ff5f08f1d3cacec5a7bb5fcd9765fe6a27e67039552d2b815288a863dae4"
+    },
+    {
+      "bytes": 2480,
+      "path": "validation/phase_5.json",
+      "sha256": "f527bc87ccb4ec8876156e26bf3288855bc7d2ebf86f2871bc1d27f2c7185d8b"
+    },
+    {
+      "bytes": 1876,
+      "path": "validation/phase_5_report.md",
+      "sha256": "a069c22f39bdc006f558a058abf305e1120c575d02d19e25542f4e87e3dd2c73"
+    },
+    {
+      "bytes": 817,
+      "path": "validation/replay.json",
+      "sha256": "5180358fc6bfa49de69528f8a16bce78a474ce687ad8a8677de10a7f6e665d27"
+    },
+    {
+      "bytes": 4153,
+      "path": "validation/replay_baseline.json",
+      "sha256": "8025de79ad935ab321063062e1abcda513761cdb5b8a5ee31bdf6747d6b54314"
+    }
+  ],
+  "manifest_sha256": "afadbf7b284f8fc141d168d397740979b9016f3725b135462cd13af443055d9a",
+  "total_bytes": 157886
+}

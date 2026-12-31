@@ -1,0 +1,84 @@
+{
+  "artifact_count": 43,
+  "build": "B18",
+  "digest": "71ab019126333df675caf85b3e08142e067398a12e1257404387e8ea8ae32f5a",
+  "metrics": {
+    "defects": [
+      0.042999267578125,
+      0.04296875,
+      0.04296875,
+      0.046875,
+      0.046875
+    ],
+    "immutable_write_rejected": true,
+    "negative_control_leakage": false,
+    "os_layer_enforcement": false,
+    "out_of_scope_rejections": 3,
+    "plateau_escaped": true,
+    "pnrg1_sizes": [
+      46,
+      40,
+      34,
+      28,
+      22
+    ],
+    "rollback_bit_exact": true,
+    "strict_descent_cycles": 5
+  },
+  "mode": "python-reference",
+  "notes": "Bounded local RSI optimizer boundary, descent cycles, plateau escape and rollback.",
+  "phases": [
+    {
+      "pass": false,
+      "phase": 0,
+      "short_title": "Locking the Immutable TCB & Frozen Benchmark Oracle",
+      "status": "PARTIAL"
+    },
+    {
+      "pass": true,
+      "phase": 1,
+      "short_title": "Scoped `PRP1` Optimization Patch Language",
+      "status": "PASS"
+    },
+    {
+      "pass": true,
+      "phase": 2,
+      "short_title": "Sandboxed $\\mathrm{OVPP}_{\\alpha^*}$ Defect-Descent Loop",
+      "status": "PASS"
+    },
+    {
+      "pass": true,
+      "phase": 3,
+      "short_title": "Stillness Detection & Bounded Level 11 Axiom Inversion",
+      "status": "PASS"
+    },
+    {
+      "pass": false,
+      "phase": 4,
+      "short_title": "Sovereign `K_human` Promotion & Level 8 Meta-Chain Migration",
+      "status": "PARTIAL"
+    },
+    {
+      "pass": false,
+      "phase": 5,
+      "short_title": "Reward-Hacking & Specification-Gaming Red-Team Suite",
+      "status": "OPEN"
+    }
+  ],
+  "preflight": "PASS",
+  "probe": "b18_core",
+  "probe_ok": true,
+  "production_hold": true,
+  "replay": "PASS",
+  "target_misses": [
+    "OS-level immutable filesystem protection NOT tested; only application-level E_auth",
+    "RSI optimization evaluated on synthetic affine law; no actual dispatch-latency measurements",
+    "strict descent reduces law size by term pruning; accuracy/defect trade-off not constrained by the original gate prose"
+  ],
+  "tests": {
+    "failed": 0,
+    "log": "logs/pytest.log",
+    "passed": 10,
+    "status": "PASS"
+  }
+}

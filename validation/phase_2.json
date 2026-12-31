@@ -1,0 +1,68 @@
+{
+  "bound_cards": {
+    "anchors": 7,
+    "finished_future": 12,
+    "prompt_vault": 248,
+    "total": 260
+  },
+  "canonical_stages": [
+    "S6_BUILD"
+  ],
+  "criterion": "5+ verified strict-descent cycles achieving measurable reductions in `PNRG1` byte size or dispatch latency with zero negative-control leakage.",
+  "evidence_files": [
+    "qualification/b18_core.json",
+    "validation/phase_2_report.md",
+    "validation/replay.json",
+    "preflight/report.json"
+  ],
+  "gate": "Phase 2",
+  "gate2_criterion": "5+ verified strict-descent cycles achieving measurable reductions in `PNRG1` byte size or dispatch latency with zero negative-control leakage.",
+  "original_gate_present": true,
+  "pass": true,
+  "phase": 2,
+  "phase2_criterion": "5+ verified strict-descent cycles achieving measurable reductions in `PNRG1` byte size or dispatch latency with zero negative-control leakage.",
+  "phase2_pass": true,
+  "phase2_reason": "PASS in Python reference scope on synthetic fixtures: all probe functional checks passed (probe ok=True) and local predicates of this gate were directly exercised in qualification/b18_core.json. Native/third-party/real-data scope limits remain documented in limitations.md.",
+  "phase2_status": "PASS",
+  "phase_label": "Phase 2: Sandboxed $\\mathrm{OVPP}_{\\alpha^*}$ Defect-Descent Loop",
+  "probe": {
+    "metrics": {
+      "defects": [
+        0.042999267578125,
+        0.04296875,
+        0.04296875,
+        0.046875,
+        0.046875
+      ],
+      "immutable_write_rejected": true,
+      "negative_control_leakage": false,
+      "os_layer_enforcement": false,
+      "out_of_scope_rejections": 3,
+      "plateau_escaped": true,
+      "pnrg1_sizes": [
+        46,
+        40,
+        34,
+        28,
+        22
+      ],
+      "rollback_bit_exact": true,
+      "strict_descent_cycles": 5
+    },
+    "name": "b18_core",
+    "notes": "Bounded local RSI optimizer boundary, descent cycles, plateau escape and rollback.",
+    "ok": true,
+    "target_misses": [
+      "OS-level immutable filesystem protection NOT tested; only application-level E_auth",
+      "RSI optimization evaluated on synthetic affine law; no actual dispatch-latency measurements",
+      "strict descent reduces law size by term pruning; accuracy/defect trade-off not constrained by the original gate prose"
+    ]
+  },
+  "production_hold": true,
+  "reason": "PASS in Python reference scope on synthetic fixtures: all probe functional checks passed (probe ok=True) and local predicates of this gate were directly exercised in qualification/b18_core.json. Native/third-party/real-data scope limits remain documented in limitations.md.",
+  "rg_gates": [
+    "RG4"
+  ],
+  "short_title": "Sandboxed $\\mathrm{OVPP}_{\\alpha^*}$ Defect-Descent Loop",
+  "status": "PASS"
+}

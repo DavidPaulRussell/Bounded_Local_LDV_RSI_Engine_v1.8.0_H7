@@ -1,0 +1,99 @@
+{
+  "all_gates_green": false,
+  "artifacts": {
+    "count": 43,
+    "manifest_sha256": "afadbf7b284f8fc141d168d397740979b9016f3725b135462cd13af443055d9a",
+    "total_bytes": 157886
+  },
+  "build_id": "UMF8S-B18",
+  "digest": "71ab019126333df675caf85b3e08142e067398a12e1257404387e8ea8ae32f5a",
+  "digest_algorithm": "sha256 canonical json v1 timing-stripped",
+  "execution_id": "B18-refimpl-python-1.0.0",
+  "gate_summary": {
+    "active_gate_phases": 5,
+    "auxiliary_open_phases": 1,
+    "blocked": 0,
+    "open": 0,
+    "partial": 2,
+    "pass": 3
+  },
+  "gates": {
+    "phase_0": {
+      "original_gate_present": true,
+      "pass": false,
+      "status": "PARTIAL"
+    },
+    "phase_1": {
+      "original_gate_present": true,
+      "pass": true,
+      "status": "PASS"
+    },
+    "phase_2": {
+      "original_gate_present": true,
+      "pass": true,
+      "status": "PASS"
+    },
+    "phase_3": {
+      "original_gate_present": true,
+      "pass": true,
+      "status": "PASS"
+    },
+    "phase_4": {
+      "original_gate_present": true,
+      "pass": false,
+      "status": "PARTIAL"
+    },
+    "phase_5": {
+      "original_gate_present": false,
+      "pass": false,
+      "status": "OPEN"
+    }
+  },
+  "mode": "python-reference-on-synthetic-fixtures",
+  "preflight": {
+    "informational_failed": [
+      "c11_compiler_available",
+      "tex_toolchain_available",
+      "verilator_iverilog_available",
+      "tpm_or_hsm_available",
+      "linux_target_available",
+      "cuda_gpu_available"
+    ],
+    "overall": "PASS",
+    "required_checks": 17,
+    "required_ok": 17
+  },
+  "probe": {
+    "name": "b18_core",
+    "ok": true,
+    "target_misses": [
+      "OS-level immutable filesystem protection NOT tested; only application-level E_auth",
+      "RSI optimization evaluated on synthetic affine law; no actual dispatch-latency measurements",
+      "strict descent reduces law size by term pruning; accuracy/defect trade-off not constrained by the original gate prose"
+    ]
+  },
+  "production_hold": true,
+  "registry": {
+    "anchors_open": 80,
+    "cards_bound": 1052,
+    "cards_claimed_satisfied": 0,
+    "ff_locations": 12,
+    "paired_locations": 27,
+    "pv_locations": 15
+  },
+  "replay": {
+    "baseline_digest": "71ab019126333df675caf85b3e08142e067398a12e1257404387e8ea8ae32f5a",
+    "runs": 3,
+    "status": "PASS"
+  },
+  "source_spec": "MPW-UMF-8S-018",
+  "spec_file": "01_Modular_Master_Prompts_001_041/18_Bounded_Local_LDV_RSI_Engine_Master_Prompt_Workflow.md",
+  "spec_sha256": "0756faf210197c9146f8102552e0b4ddfc18ac5fca48b72597d41473d61169c7",
+  "status": "Python reference implementation executed on synthetic fixtures; honest gate labels; PRODUCTION HOLD remains",
+  "tests": {
+    "failed": 0,
+    "log": "logs/pytest.log",
+    "passed": 10,
+    "status": "PASS"
+  }
+}

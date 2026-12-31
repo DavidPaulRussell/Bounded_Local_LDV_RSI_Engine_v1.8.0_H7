@@ -1,0 +1,6 @@
+In C:\Users\russe\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\repoagent_pydeps.pth: E:\Users\russe\Desktop\Repo Agents Cache (CSA-PK 2.0)\pydeps does not exist; skipping sys.path append
+[B18] probe ok=True phases=6 digest=71ab019126333df675caf85b3e08142e067398a12e1257404387e8ea8ae32f5a
+[B18] metrics={"defects": [0.042999267578125, 0.04296875, 0.04296875, 0.046875, 0.046875], "immutable_write_rejected": true, "negative_control_leakage": false, "os_layer_enforcement": false, "out_of_scope_rejections": 3, "plateau_escaped": true, "pnrg1_sizes": [46, 40, 34, 28, 22], "rollback_bit_exact": true, "strict_descent_cycles": 5}
+[B18] target_miss_1=OS-level immutable filesystem protection NOT tested; only application-level E_auth
+[B18] target_miss_2=RSI optimization evaluated on synthetic affine law; no actual dispatch-latency measurements
+[B18] target_miss_3=strict descent reduces law size by term pruning; accuracy/defect trade-off not constrained by the original gate prose

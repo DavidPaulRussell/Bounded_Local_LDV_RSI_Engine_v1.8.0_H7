@@ -1,0 +1,68 @@
+{
+  "bound_cards": {
+    "anchors": 22,
+    "finished_future": 24,
+    "prompt_vault": 221,
+    "total": 245
+  },
+  "canonical_stages": [
+    "S8_VERIFY"
+  ],
+  "criterion": "One-click promotion and verified bit-exact rollback to prior epoch $\\sigma_m$.",
+  "evidence_files": [
+    "qualification/b18_core.json",
+    "validation/phase_4_report.md",
+    "validation/replay.json",
+    "preflight/report.json"
+  ],
+  "gate": "Phase 4",
+  "gate4_criterion": "One-click promotion and verified bit-exact rollback to prior epoch $\\sigma_m$.",
+  "original_gate_present": true,
+  "pass": false,
+  "phase": 4,
+  "phase4_criterion": "One-click promotion and verified bit-exact rollback to prior epoch $\\sigma_m$.",
+  "phase4_pass": false,
+  "phase4_reason": "PARTIAL: Python reference probe functional checks passed (ok=True) on synthetic fixtures and local evidence is recorded in qualification/b18_core.json, but the full original criterion is not met. Blocking/partial gaps: OS-level immutable filesystem protection NOT tested; only application-level E_auth; RSI optimization evaluated on synthetic affine law; no actual dispatch-latency measurements; strict descent reduces law size by term pruning; accuracy/defect trade-off not constrained by the original gate prose",
+  "phase4_status": "PARTIAL",
+  "phase_label": "Phase 4: Sovereign `K_human` Promotion & Level 8 Meta-Chain Migration",
+  "probe": {
+    "metrics": {
+      "defects": [
+        0.042999267578125,
+        0.04296875,
+        0.04296875,
+        0.046875,
+        0.046875
+      ],
+      "immutable_write_rejected": true,
+      "negative_control_leakage": false,
+      "os_layer_enforcement": false,
+      "out_of_scope_rejections": 3,
+      "plateau_escaped": true,
+      "pnrg1_sizes": [
+        46,
+        40,
+        34,
+        28,
+        22
+      ],
+      "rollback_bit_exact": true,
+      "strict_descent_cycles": 5
+    },
+    "name": "b18_core",
+    "notes": "Bounded local RSI optimizer boundary, descent cycles, plateau escape and rollback.",
+    "ok": true,
+    "target_misses": [
+      "OS-level immutable filesystem protection NOT tested; only application-level E_auth",
+      "RSI optimization evaluated on synthetic affine law; no actual dispatch-latency measurements",
+      "strict descent reduces law size by term pruning; accuracy/defect trade-off not constrained by the original gate prose"
+    ]
+  },
+  "production_hold": true,
+  "reason": "PARTIAL: Python reference probe functional checks passed (ok=True) on synthetic fixtures and local evidence is recorded in qualification/b18_core.json, but the full original criterion is not met. Blocking/partial gaps: OS-level immutable filesystem protection NOT tested; only application-level E_auth; RSI optimization evaluated on synthetic affine law; no actual dispatch-latency measurements; strict descent reduces law size by term pruning; accuracy/defect trade-off not constrained by the original gate prose",
+  "rg_gates": [
+    "RG6"
+  ],
+  "short_title": "Sovereign `K_human` Promotion & Level 8 Meta-Chain Migration",
+  "status": "PARTIAL"
+}

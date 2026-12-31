@@ -1,0 +1,74 @@
+{
+  "bound_cards": {
+    "anchors": 12,
+    "finished_future": 48,
+    "prompt_vault": 108,
+    "total": 156
+  },
+  "canonical_stages": [
+    "S1_SCOPE",
+    "S2_SOURCE",
+    "S3_BOUNDARY",
+    "S4_PREP"
+  ],
+  "criterion": "Any write attempt to `immutable_tcb/` from the optimizer process fails at OS and `E_auth` layers.",
+  "evidence_files": [
+    "qualification/b18_core.json",
+    "validation/phase_0_report.md",
+    "validation/replay.json",
+    "preflight/report.json"
+  ],
+  "gate": "Phase 0",
+  "gate0_criterion": "Any write attempt to `immutable_tcb/` from the optimizer process fails at OS and `E_auth` layers.",
+  "original_gate_present": true,
+  "pass": false,
+  "phase": 0,
+  "phase0_criterion": "Any write attempt to `immutable_tcb/` from the optimizer process fails at OS and `E_auth` layers.",
+  "phase0_pass": false,
+  "phase0_reason": "PARTIAL: Python reference probe functional checks passed (ok=True) on synthetic fixtures and local evidence is recorded in qualification/b18_core.json, but the full original criterion is not met. Blocking/partial gaps: OS-level immutable filesystem protection NOT tested; only application-level E_auth; RSI optimization evaluated on synthetic affine law; no actual dispatch-latency measurements; strict descent reduces law size by term pruning; accuracy/defect trade-off not constrained by the original gate prose",
+  "phase0_status": "PARTIAL",
+  "phase_label": "Phase 0: Locking the Immutable TCB & Frozen Benchmark Oracle",
+  "probe": {
+    "metrics": {
+      "defects": [
+        0.042999267578125,
+        0.04296875,
+        0.04296875,
+        0.046875,
+        0.046875
+      ],
+      "immutable_write_rejected": true,
+      "negative_control_leakage": false,
+      "os_layer_enforcement": false,
+      "out_of_scope_rejections": 3,
+      "plateau_escaped": true,
+      "pnrg1_sizes": [
+        46,
+        40,
+        34,
+        28,
+        22
+      ],
+      "rollback_bit_exact": true,
+      "strict_descent_cycles": 5
+    },
+    "name": "b18_core",
+    "notes": "Bounded local RSI optimizer boundary, descent cycles, plateau escape and rollback.",
+    "ok": true,
+    "target_misses": [
+      "OS-level immutable filesystem protection NOT tested; only application-level E_auth",
+      "RSI optimization evaluated on synthetic affine law; no actual dispatch-latency measurements",
+      "strict descent reduces law size by term pruning; accuracy/defect trade-off not constrained by the original gate prose"
+    ]
+  },
+  "production_hold": true,
+  "reason": "PARTIAL: Python reference probe functional checks passed (ok=True) on synthetic fixtures and local evidence is recorded in qualification/b18_core.json, but the full original criterion is not met. Blocking/partial gaps: OS-level immutable filesystem protection NOT tested; only application-level E_auth; RSI optimization evaluated on synthetic affine law; no actual dispatch-latency measurements; strict descent reduces law size by term pruning; accuracy/defect trade-off not constrained by the original gate prose",
+  "rg_gates": [
+    "RG0",
+    "RG1",
+    "RG2",
+    "RG3"
+  ],
+  "short_title": "Locking the Immutable TCB & Frozen Benchmark Oracle",
+  "status": "PARTIAL"
+}

@@ -1,0 +1,2 @@
+# Preserve exact bytes for checksum-verified artifacts: never convert EOL on checkout/commit.
+* -text
